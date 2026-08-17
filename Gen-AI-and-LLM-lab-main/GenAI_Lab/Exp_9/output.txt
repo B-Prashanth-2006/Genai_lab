@@ -1,0 +1,12 @@
+Sample Input:
+  Image of a dog in a field (URL) + Question: 'What animal is in the picture?'
+
+Sample Output:
+  Generated Caption: a dog running through a grassy field
+  Question: What animal is in the picture?
+  Answer: dog
+
+Result:
+A multimodal AI application integrating text and image inputs was
+successfully developed using the BLIP model, performing both image
+captioning and visual question answering.
